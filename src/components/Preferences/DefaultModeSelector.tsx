@@ -106,7 +106,7 @@ const DefaultModeSelector: React.FC = () => {
                 <i className={`${GAME_MODES.find(m => m.value === currentMode)?.iconClass || 'fa-extra-mode-osu'} text-lg`}></i>
               </div>
               <span className="text-lg font-medium text-gray-900 dark:text-white">
-                {currentMode ? getModeName(currentMode) : 'osu!'}
+                {currentMode ? getModeName(currentMode) : 'Standard'}
               </span>
             </div>
             <button

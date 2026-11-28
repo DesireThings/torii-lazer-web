@@ -7,7 +7,7 @@ export default function HomeFooter() {
         <div>
           <p className="torii-home__footer-brand">Torii</p>
           <p>A community-run rhythm game server. Not affiliated with, endorsed by, or supported by ppy Pty Ltd.</p>
-          <p>Built with osu-framework and g0v0, with thanks to open-source contributors.</p>
+          <p>Built with Torii Framework, with thanks to open-source contributors.</p>
           <p className="torii-home__art-credit">Some art and default avatars on Torii are AI-assisted.</p>
         </div>
         <nav aria-label="Footer resources">

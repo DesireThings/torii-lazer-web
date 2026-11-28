@@ -45,14 +45,14 @@ const formatLength = (seconds: number): string => {
 };
 
 const MODE_LABEL: Record<GameModeStr, string> = {
-  osu: 'osu!',
+  osu: 'Standard',
   taiko: 'Taiko',
   fruits: 'Catch',
   mania: 'Mania',
-  osurx: 'osu!RX',
+  osurx: 'Standard RX',
   taikorx: 'Taiko RX',
   fruitsrx: 'Catch RX',
-  osuap: 'osu!AP',
+  osuap: 'Standard AP',
 };
 
 interface SetGroup {

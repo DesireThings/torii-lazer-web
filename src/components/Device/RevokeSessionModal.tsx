@@ -41,14 +41,14 @@ const RevokeSessionModal: React.FC<RevokeSessionModalProps> = ({
 
   // Get the client display name (simplified, consistent with the main component)
   const getClientDisplayName = (session: DeviceSession) => {
-    if (session.user_agent === 'osu!' || session.user_agent.toLowerCase().includes('osu!')) {
-      return 'osu!lazer';
+    if (session.user_agent === 'osu!' || session.user_agent.toLowerCase().includes('osu!') || session.user_agent.toLowerCase().includes('torii')) {
+      return 'Torii Client';
     }
     if (session.client_display_name && session.client_display_name !== 'osu! web') {
       return session.client_display_name;
     }
     if (session.device_type === 'osu_web') {
-      return 'osu! web';
+      return 'Torii Web';
     }
     const ua = session.user_agent.toLowerCase();
     if (ua.includes('edge')) return 'Microsoft Edge';

@@ -101,9 +101,9 @@ const DeviceManagement: React.FC = () => {
 
   // Get the client display name
   const getClientDisplayName = (session: DeviceSession) => {
-    // Check whether it's the osu!lazer client
-    if (session.user_agent === 'osu!' || session.user_agent.toLowerCase().includes('osu!')) {
-      return 'osu!lazer';
+    // Check whether it's the Torii desktop/mobile client
+    if (session.user_agent === 'osu!' || session.user_agent.toLowerCase().includes('osu!') || session.user_agent.toLowerCase().includes('torii')) {
+      return 'Torii Client';
     }
 
     // Prefer a custom display name if present
@@ -113,7 +113,7 @@ const DeviceManagement: React.FC = () => {
 
     // Otherwise return a name based on the device type
     if (session.device_type === 'osu_web') {
-      return 'osu! web';
+      return 'Torii Web';
     }
 
     // Otherwise derive the browser name from the user agent

@@ -189,7 +189,6 @@ const BeatmapPage: React.FC = () => {
     : 'linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.95))';
   const apiBaseUrl = API_BASE_URL;
   const selectedMode = selectedBeatmap?.mode || 'osu';
-  const osuBeatmapsetUrl = `https://osu.ppy.sh/beatmapsets/${beatmapset.id}#${selectedMode}/${selectedBeatmap.id}`;
   const downloadUrl = `${apiBaseUrl}/api/v2/beatmapsets/${beatmapset.id}/download?noVideo=true`;
 
   return (
@@ -581,17 +580,6 @@ const BeatmapPage: React.FC = () => {
                     {t('beatmap.preview')}
                   </a>
                 )}
-                <a
-                  href={osuBeatmapsetUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="torii-btn-glass w-full"
-                >
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                  {t('beatmap.viewOnOsu')}
-                </a>
               </div>
             </div>
           </div>

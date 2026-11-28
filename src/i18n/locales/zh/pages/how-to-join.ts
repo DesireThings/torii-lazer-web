@@ -7,11 +7,11 @@ export const howToJoinPage = {
     "method1": {
       "title": "使用我们的自定义客户端",
       "recommended": "推荐",
-      "description": "此方法推荐给所有能在其平台上运行 osu!lazer 的用户。",
+      "description": "此方法推荐给所有能在其平台上运行 Torii 客户端的用户。",
       "steps": {
         "title": "操作步骤：",
         "step1": {
-          "title": "下载 g0v0! 自定义客户端",
+          "title": "下载 Torii 自定义客户端",
           "pcVersion": "PC 版本：",
           "androidVersion": "安卓版本：",
           "downloadPc": "从 GitHub Releases 下载",
@@ -20,12 +20,12 @@ export const howToJoinPage = {
         },
         "step2": {
           "title": "启动游戏，打开 设置 → 在线，在\"Custom API Server URL\"字段中填入：",
-          "description": "在osu lazer的设置中找到“在线”Section，找到“Custom API Server URL”设置项，并在其输入框中输入下面的文本：",
+          "description": "在 Torii 的设置中找到“在线”部分，找到“Custom API Server URL”设置项，并在其输入框中输入下面的文本：",
           "imageHint": "如图所示"
         },
         "step3": {
           "title": "重启游戏，开始享受游戏！",
-          "description": "输入URL后退出osu lazer并重新启动即可生效"
+          "description": "输入URL后退出 Torii 并重新启动即可生效"
         }
       }
     },

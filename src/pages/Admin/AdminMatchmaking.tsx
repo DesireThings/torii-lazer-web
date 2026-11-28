@@ -26,14 +26,14 @@ import PoolAutoImportPanel from '../../components/Matchmaking/PoolAutoImportPane
  */
 
 const RULESET_OPTIONS: { value: number; label: string }[] = [
-  { value: 0, label: 'osu! standard' },
-  { value: 1, label: 'osu!taiko' },
-  { value: 2, label: 'osu!catch' },
-  { value: 3, label: 'osu!mania' },
-  { value: 4, label: 'osu!rx' },
-  { value: 5, label: 'osu!ap' },
-  { value: 6, label: 'taiko!rx' },
-  { value: 7, label: 'fruits!rx' },
+  { value: 0, label: 'Standard' },
+  { value: 1, label: 'Taiko' },
+  { value: 2, label: 'Catch' },
+  { value: 3, label: 'Mania' },
+  { value: 4, label: 'Standard RX' },
+  { value: 5, label: 'Standard AP' },
+  { value: 6, label: 'Taiko RX' },
+  { value: 7, label: 'Catch RX' },
 ];
 
 // Type discriminator removed from the admin UI: every matchmaking pool
@@ -842,7 +842,7 @@ const AdminMatchmaking: React.FC = () => {
               <input
                 value={createForm.name}
                 onChange={(e) => setCreateForm({ ...createForm, name: e.target.value })}
-                placeholder="e.g. osu! standard 2K-3K"
+                placeholder="e.g. Standard 2K-3K"
                 className="mm-input w-full px-3 py-2 text-sm"
               />
             </FormField>

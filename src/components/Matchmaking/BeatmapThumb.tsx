@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { API_BASE_URL } from '../../utils/apiBaseUrl';
 
 /**
  * Tiny "album art" thumb for a beatmap row.
@@ -42,7 +43,7 @@ const BeatmapThumb: React.FC<BeatmapThumbProps> = ({
   // g0v0's cover proxy so it keeps working even if our beatmapsets row is
   // a placeholder.
   const coverUrl = setId != null
-    ? `https://assets.ppy.sh/beatmaps/${setId}/covers/list@2x.jpg`
+    ? `${API_BASE_URL}/api/v2/beatmapsets/${setId}/cover/list@2x.jpg`
     : null;
 
   return (

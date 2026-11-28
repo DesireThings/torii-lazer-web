@@ -25,10 +25,10 @@ const VERDICT_OPTIONS: Array<{ value: string; label: string }> = [
 
 const GAMEMODE_OPTIONS: Array<{ value: string; label: string }> = [
   { value: '', label: 'Any' },
-  { value: '0', label: 'osu!' },
-  { value: '1', label: 'taiko' },
-  { value: '2', label: 'catch' },
-  { value: '3', label: 'mania' },
+  { value: '0', label: 'Standard' },
+  { value: '1', label: 'Taiko' },
+  { value: '2', label: 'Catch' },
+  { value: '3', label: 'Mania' },
 ];
 
 const AdminAnticheatReplays: React.FC = () => {

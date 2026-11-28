@@ -52,7 +52,6 @@ const TeamRankingCard: React.FC<Props> = ({
   const rawCoverUrl = team.cover_url;
   const defaultCoverUrls = [
     'https://assets-ppy.g0v0.top/user-profile-covers/default.jpeg',
-    'https://assets.ppy.sh/user-profile-covers/default.jpeg',
   ];
   const coverUrl = rawCoverUrl && !defaultCoverUrls.includes(rawCoverUrl) ? rawCoverUrl : undefined;
 

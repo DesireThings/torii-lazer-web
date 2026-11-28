@@ -49,17 +49,17 @@ interface PlayMode {
 }
 
 const PLAY_MODES: PlayMode[] = [
-  { id: 'osu',       label: 'osu!',                rulesetId: 0, autoMod: null },
-  { id: 'osu-rx',    label: 'osu!relax',           rulesetId: 0, autoMod: 'RX' },
-  { id: 'osu-ap',    label: 'osu!autopilot',       rulesetId: 0, autoMod: 'AP' },
-  { id: 'taiko',     label: 'osu!taiko',           rulesetId: 1, autoMod: null },
-  { id: 'taiko-rx',  label: 'osu!taiko relax',     rulesetId: 1, autoMod: 'RX' },
-  { id: 'fruits',    label: 'osu!catch',           rulesetId: 2, autoMod: null },
-  { id: 'fruits-rx', label: 'osu!catch relax',     rulesetId: 2, autoMod: 'RX' },
-  { id: 'mania',     label: 'osu!mania',           rulesetId: 3, autoMod: null },
+  { id: 'osu',       label: 'Standard',            rulesetId: 0, autoMod: null },
+  { id: 'osu-rx',    label: 'Standard Relax',      rulesetId: 0, autoMod: 'RX' },
+  { id: 'osu-ap',    label: 'Standard Autopilot',  rulesetId: 0, autoMod: 'AP' },
+  { id: 'taiko',     label: 'Taiko',               rulesetId: 1, autoMod: null },
+  { id: 'taiko-rx',  label: 'Taiko Relax',         rulesetId: 1, autoMod: 'RX' },
+  { id: 'fruits',    label: 'Catch',               rulesetId: 2, autoMod: null },
+  { id: 'fruits-rx', label: 'Catch Relax',         rulesetId: 2, autoMod: 'RX' },
+  { id: 'mania',     label: 'Mania',               rulesetId: 3, autoMod: null },
 ];
 
-const RULESET_LABEL = ['osu!', 'osu!taiko', 'osu!catch', 'osu!mania'];
+const RULESET_LABEL = ['Standard', 'Taiko', 'Catch', 'Mania'];
 
 const detectPlayMode = (rulesetId: number, requiredMods: ApiMod[]): PlayMode => {
   const acronyms = new Set(requiredMods.map((m) => m.acronym));

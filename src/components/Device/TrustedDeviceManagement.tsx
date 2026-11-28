@@ -90,7 +90,7 @@ const TrustedDeviceManagement: React.FC<TrustedDeviceManagementProps> = ({ class
     const { user_agent_info, client_type } = device;
     
     if (client_type === 'desktop' || user_agent_info.is_client) {
-      return 'osu!lazer';
+      return 'Torii Client';
     }
     
     if (user_agent_info.browser && user_agent_info.browser !== 'Unknown') {

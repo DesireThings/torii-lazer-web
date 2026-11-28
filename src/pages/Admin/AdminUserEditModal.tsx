@@ -32,7 +32,7 @@ const TORII_TITLES: ToriiTitleDef[] = [
   // Mapping & competitive roles.
   { key: 'pooler',        label: 'Map Pooler',         shortName: 'MAP', colour: '#B24BF3', category: 'mapping' },
   { key: 'tournament',    label: 'Tournament Staff',   shortName: 'TRN', colour: '#3F51B5', category: 'mapping' },
-  { key: 'advisor-osu',   label: 'osu! Advisor',       shortName: 'ADV', colour: '#FF66AA', category: 'mapping' },
+  { key: 'advisor-osu',   label: 'Standard Advisor',   shortName: 'ADV', colour: '#FF66AA', category: 'mapping' },
   { key: 'advisor-taiko', label: 'Taiko Advisor',      shortName: 'ADV', colour: '#FF6B35', category: 'mapping' },
   { key: 'advisor-catch', label: 'Catch Advisor',      shortName: 'ADV', colour: '#26C6A6', category: 'mapping' },
   { key: 'advisor-mania', label: 'Mania Advisor',      shortName: 'ADV', colour: '#E91E8C', category: 'mapping' },

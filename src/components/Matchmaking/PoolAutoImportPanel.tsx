@@ -95,14 +95,14 @@ const SR_HINTS: Record<number, { tier: string; sr: number }[]> = {
 };
 
 const RULESET_LABEL: Record<number, string> = {
-  0: 'osu! standard',
-  1: 'osu!taiko',
-  2: 'osu!catch',
-  3: 'osu!mania',
-  4: 'osu!rx',
-  5: 'osu!ap',
-  6: 'taiko!rx',
-  7: 'fruits!rx',
+  0: 'Standard',
+  1: 'Taiko',
+  2: 'Catch',
+  3: 'Mania',
+  4: 'Standard RX',
+  5: 'Standard AP',
+  6: 'Taiko RX',
+  7: 'Catch RX',
 };
 
 const formatSeconds = (s: number): string => {
@@ -276,7 +276,7 @@ const PoolAutoImportPanel: React.FC<Props> = ({ poolId, rulesetId, onImported })
         <div>
           <div className="text-sm text-gray-200 font-semibold">Featured Artists only</div>
           <div className="text-xs text-gray-500">
-            Limit to maps whose track is in osu!'s curated FA catalogue. Tighter pool, smaller
+            Limit to maps whose track is in the curated FA catalogue. Tighter pool, smaller
             count.
           </div>
         </div>
