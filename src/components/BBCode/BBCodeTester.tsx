@@ -29,7 +29,7 @@ function hello() {
 [*]List item 3
 [/list]
 
-[url=https://osu.ppy.sh]osu! website[/url]
+[url=https://lazer.shikkesora.com]Torii website[/url]
 [profile=123456]User link[/profile]
 
 [centre]Centered text[/centre]
@@ -38,7 +38,7 @@ function hello() {
 
 [notice]Important notice content[/notice]
 
-[img]https://assets.ppy.sh/images/osu-logo.png[/img]
+[img]/image/logos/torii-512.png[/img]
 
 [youtube]dQw4w9WgXcQ[/youtube]`);
 

@@ -94,7 +94,7 @@ const AchievementMedal: React.FC<{
 
   const tooltipId = `ach-${achievementId}`;
   const awardedDate = achievedAt ? new Date(achievedAt).toLocaleDateString() : '';
-  const imageUrl = `https://assets.ppy.sh/medals/client/${ach.assets_id}@2x.png`;
+  const imageUrl = `/image/achievement_images/${ach.assets_id}@2x.png`;
 
   return (
     <div className="relative">
@@ -112,6 +112,10 @@ const AchievementMedal: React.FC<{
           alt={ach.name}
           className="w-full h-full object-contain"
           loading="lazy"
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = '/image/logos/torii-512.png';
+          }}
         />
       </button>
       <Tooltip id={tooltipId} place="top" style={{ maxWidth: '220px', padding: '8px 12px' }} />

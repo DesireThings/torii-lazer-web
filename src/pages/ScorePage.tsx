@@ -262,8 +262,8 @@ const AccuracyRing: React.FC<{
 };
 
 const formatMode = (mode?: string) => {
-  if (!mode) return 'osu!';
-  if (mode === 'osu') return 'osu!';
+  if (!mode) return 'Torii';
+  if (mode === 'osu') return 'Torii';
   return mode;
 };
 

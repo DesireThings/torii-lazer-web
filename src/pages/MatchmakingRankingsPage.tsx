@@ -47,10 +47,10 @@ import PoolStatsPanel from '../components/Matchmaking/PoolStatsPanel';
  */
 
 const RULESET_LABEL: Record<number, string> = {
-  0: 'osu!',
-  1: 'osu!taiko',
-  2: 'osu!catch',
-  3: 'osu!mania',
+  0: 'Torii',
+  1: 'Torii Drums',
+  2: 'Torii Catch',
+  3: 'Torii Keys',
 };
 
 const RANK_BADGES: Record<number, { color: string; icon: React.ReactNode; ring: string }> = {

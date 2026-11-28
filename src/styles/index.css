@@ -206,59 +206,7 @@
   }
 }
 
-/* Import the Extra font */
-@font-face {
-  font-family: 'Extra';
-  src: url('/fonts/extra.96448ca7.woff2') format('woff2');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
 
-/* Game mode icon font styles */
-.fa-extra-mode-osu::before {
-  font-family: 'Extra';
-  content: "\e800";
-}
-
-.fa-extra-mode-fruits::before {
-  font-family: 'Extra';
-  content: "\e801";
-}
-
-.fa-extra-mode-mania::before {
-  font-family: 'Extra';
-  content: "\e802";
-}
-
-.fa-extra-mode-taiko::before {
-  font-family: 'Extra';
-  content: "\e803";
-}
-
-.fa-extra-osu::before {
-  font-family: 'Extra';
-  content: "\e805";
-}
-
-.fa-extra-team-leader::before {
-  font-family: 'Extra';
-  content: "\e806";
-}
-
-/* Shared icon font base styles */
-.fa-extra-mode-osu,
-.fa-extra-mode-fruits,
-.fa-extra-mode-mania,
-.fa-extra-mode-taiko,
-.fa-extra-osu,
-.fa-extra-team-leader {
-  display: inline-block;
-  font-style: normal;
-  font-variant: normal;
-  text-rendering: auto;
-  line-height: 1;
-}
 
 :root {
   color-scheme: dark;
